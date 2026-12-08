@@ -1,0 +1,20 @@
+quantization backend: fbgemm
+class counts in random calibration subset: [45, 41, 59, 56, 55, 62, 41, 54, 45, 42]
+fp32_baseline {
+  "accuracy": 0.8986,
+  "size_kb": 1600.9501953125,
+  "batch256_ms": 44.67322799996509,
+  "single_ms": 0.4811855000070864
+}
+static_int8_random_calib {
+  "accuracy": 0.9011,
+  "size_kb": 413.2705078125,
+  "batch256_ms": 49.71879599997919,
+  "single_ms": 0.5614944999479121
+}
+static_int8_class0_only_calib {
+  "accuracy": 0.9013,
+  "size_kb": 413.2705078125,
+  "batch256_ms": 53.01377800003593,
+  "single_ms": 0.5610365000165984
+}

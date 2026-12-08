@@ -1,18 +1,18 @@
-# ML Systems — Lab 1
+# ml-systems-labs
 
-Student project for Lab 1: Environment and First System Measurements.
+Individual labs and project for *Introduction to Machine Learning Systems* (Reddi).
 
-## Windows setup
-
-Use Python 3.11.8.
-
-```powershell
-py -3.11 -m venv .venv
-.venv\Scripts\activate
-python -m pip install --upgrade pip
+## Setup
+```bash
+python3.11 -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-python lab01/src/print_versions.py > lab01/results/versions.txt
-python lab01/src/lab01.py
 ```
 
-The required Breast Cancer Wisconsin (Diagnostic) dataset is loaded through scikit-learn; no dataset file needs to be committed.
+## Layout
+Each `labNN/` has `report.md`, `src/` and `results/`. Data is downloaded into `data/`
+(git-ignored) by the scripts. `project/` holds the course project.
+
+| Lab | Topic |
+|---|---|
+| lab08 | Quantization and export (`bash lab08/src/run_all.sh`) |

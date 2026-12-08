@@ -1,0 +1,8 @@
+{
+  "fp32_accuracy": 0.8986,
+  "tensor": "fc1.weight",
+  "shape": [
+    256,
+    1568
+  ]
+}

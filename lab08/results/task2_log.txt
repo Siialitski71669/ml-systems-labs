@@ -1,0 +1,13 @@
+quantization backend: fbgemm
+fp32_baseline {
+  "accuracy": 0.8986,
+  "size_kb": 1600.9501953125,
+  "batch256_ms": 42.64919100000952,
+  "single_ms": 0.45917399995687447
+}
+dynamic_int8 {
+  "accuracy": 0.8994,
+  "size_kb": 418.8115234375,
+  "batch256_ms": 41.78609799998867,
+  "single_ms": 0.53278699999737
+}

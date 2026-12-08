@@ -1,0 +1,16 @@
+{
+  "onnxruntime": "1.32.0",
+  "onnx": "1.23.2",
+  "opset": 17,
+  "max_abs_diff": 3.814697265625e-06,
+  "tolerance": 0.0001,
+  "passed": true,
+  "argmax_agreement": 1.0,
+  "onnx_size_kb": 2.7509765625,
+  "latency_ms": {
+    "torch_batch256": 42.65860900000007,
+    "onnxruntime_batch256": 8.459195999989788,
+    "torch_single": 0.47615249997079445,
+    "onnxruntime_single": 0.1238495000848161
+  }
+}

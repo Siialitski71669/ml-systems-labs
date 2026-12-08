@@ -1,0 +1,9 @@
+fp32 baseline accuracy: 0.8986
+tensor: fc1.weight shape=(256, 1568), max|W|=0.3730
+ bits granularity  n_scales  unique_levels_used       mse  sqnr_db  model_acc_all_layers_quantized
+    8  per-tensor         1                 204 7.222e-07  33.0696                          0.8990
+    8 per-channel       256                 255 1.712e-07  39.3201                          0.8985
+    4  per-tensor         1                  14 2.331e-04   7.9806                          0.8917
+    4 per-channel       256                  15 5.633e-05  14.1491                          0.8952
+    2  per-tensor         1                   3 1.439e-03   0.0766                          0.1816
+    2 per-channel       256                   3 1.189e-03   0.9049                          0.2866

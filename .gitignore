@@ -1,12 +1,13 @@
+# data is downloaded by scripts
+data/
 .venv/
 __pycache__/
 *.pyc
-data/
+.ipynb_checkpoints/
+mlruns/
 .DS_Store
 
-# MLflow artifacts
+# Local experiment files
 mlflow.db
-mlruns/
-
-# Large profiling trace
 lab06/results/profile_trace.json
+Thumbs.db

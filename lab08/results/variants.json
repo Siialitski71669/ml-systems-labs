@@ -1,0 +1,72 @@
+[
+  {
+    "variant": "baseline",
+    "accuracy": 0.8986,
+    "size_kb": 1600.9501953125,
+    "size_zlib_kb": 1485.76171875,
+    "params": 409034,
+    "weight_sparsity": 0.0,
+    "batch256_ms": 44.305217999976776,
+    "single_ms": 0.48085800000308154
+  },
+  {
+    "variant": "pruned",
+    "accuracy": 0.9136,
+    "size_kb": 1601.0126953125,
+    "size_zlib_kb": 591.4384765625,
+    "params": 409034,
+    "weight_sparsity": 0.7,
+    "batch256_ms": 44.82111400000122,
+    "single_ms": 0.4613654999729988
+  },
+  {
+    "variant": "distilled",
+    "accuracy": 0.8886,
+    "size_kb": 206.8876953125,
+    "size_zlib_kb": 190.9189453125,
+    "params": 52138,
+    "weight_sparsity": 0.0,
+    "batch256_ms": 22.522391000052266,
+    "single_ms": 0.2774469999735629
+  },
+  {
+    "variant": "dynamic quant",
+    "accuracy": 0.8994,
+    "size_kb": 418.8115234375,
+    "size_zlib_kb": 312.814453125,
+    "params": 409034,
+    "weight_sparsity": 0.0,
+    "batch256_ms": 43.79835899999307,
+    "single_ms": 0.5456014999936087
+  },
+  {
+    "variant": "static quant",
+    "accuracy": 0.9011,
+    "size_kb": 413.2705078125,
+    "size_zlib_kb": 375.19140625,
+    "params": 409034,
+    "weight_sparsity": 0.0,
+    "batch256_ms": 47.203925999951935,
+    "single_ms": 0.5468835000215222
+  },
+  {
+    "variant": "pruned + static quant",
+    "accuracy": 0.9145,
+    "size_kb": 413.2705078125,
+    "size_zlib_kb": 172.681640625,
+    "params": 409034,
+    "weight_sparsity": 0.7,
+    "batch256_ms": 48.62337800000205,
+    "single_ms": 0.5496099999504622
+  },
+  {
+    "variant": "distilled + static quant",
+    "accuracy": 0.8888,
+    "size_kb": 60.7705078125,
+    "size_zlib_kb": 49.869140625,
+    "params": 52138,
+    "weight_sparsity": 0.0,
+    "batch256_ms": 42.45546300001024,
+    "single_ms": 0.5313974999694437
+  }
+]
