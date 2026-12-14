@@ -1,0 +1,5 @@
+{
+  "batch": 256,
+  "max_threads": 16,
+  "stops_improving_at": null
+}

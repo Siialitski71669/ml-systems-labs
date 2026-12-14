@@ -1,0 +1,26 @@
+{
+  "train_3_epochs": {
+    "duration": 27.608121395111084,
+    "emissions": 0.0002519529047491,
+    "energy_consumed": 0.0003978865507354,
+    "cpu_power": 42.5,
+    "ram_power": 5.86115312576294,
+    "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+    "country_iso_code": "POL",
+    "tracking_mode": "machine"
+  },
+  "inference": {
+    "duration": 9.058067321777344,
+    "emissions": 8.381627254748652e-05,
+    "energy_consumed": 0.0001323634971092,
+    "cpu_power": 42.5,
+    "ram_power": 5.86115312576294,
+    "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+    "country_iso_code": "POL",
+    "tracking_mode": "machine"
+  },
+  "inference_samples": 200000,
+  "inference_energy_per_1000_samples_kwh": 6.618174855459999e-07,
+  "inference_co2_per_1000_samples_kg": 4.190813627374326e-07,
+  "train_to_inference_energy_ratio_per_run": 60.12028382827378
+}

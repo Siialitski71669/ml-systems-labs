@@ -1,0 +1,26 @@
+﻿Python 3.11.9 (Windows-10-10.0.26300-SP0, AMD64)
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.0
+scipy==1.13.1
+matplotlib==3.9.0
+seaborn: NOT INSTALLED
+torch==2.3.1+cpu
+torchvision==0.18.1+cpu
+torchinfo==1.8.0
+thop==0.1.1-2209072238
+onnx==1.16.1
+onnxruntime==1.18.0
+mlflow==3.18.0
+memory-profiler: NOT INSTALLED
+psutil==5.9.8
+codecarbon==2.4.2
+fastapi==0.162.3
+uvicorn==0.54.0
+pytest: NOT INSTALLED
+httpx: NOT INSTALLED
+locust: NOT INSTALLED
+requests==2.34.2
+pyarrow==26.0.1
+joblib==1.4.2
+tqdm: NOT INSTALLED

@@ -1,0 +1,7 @@
+{
+  "peak_gflops": 710.4,
+  "peak_bw_gbs": 25.6,
+  "peak_source": "published (Derived theoretical upper bound: Intel ARK i5-12500H specifications (AVX2, P-core max turbo 4.5 GHz, E-core max turbo 3.3 GHz); FP32 AVX2 FMA estimate. Memory: single-channel DDR4-3200 theoretical bandwidth, 25.6 GB/s.)",
+  "ridge_flop_per_byte": 27.749999999999996,
+  "threads": 12
+}

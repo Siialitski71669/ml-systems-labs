@@ -1,0 +1,51 @@
+{
+  "trials": 7,
+  "median_of_trial_medians_ms": {
+    "pytorch": 0.2029,
+    "onnxruntime": 0.0615
+  },
+  "trial_medians_ms": {
+    "pytorch": [
+      0.19855,
+      0.2041,
+      0.19865,
+      0.60485,
+      0.35335,
+      0.2029,
+      0.1913
+    ],
+    "onnxruntime": [
+      0.0557,
+      0.0574,
+      0.07435,
+      0.06545000000000001,
+      0.0814,
+      0.05835,
+      0.0615
+    ]
+  },
+  "run_to_run_range_ms": {
+    "pytorch": 0.41355,
+    "onnxruntime": 0.0257
+  },
+  "run_to_run_cv_percent": {
+    "pytorch": 51.340511108190746,
+    "onnxruntime": 13.751716975536617
+  },
+  "difference_pytorch_minus_ort_ms": 0.1414,
+  "speed_ratio_pytorch_over_ort": 3.299186991869919,
+  "bootstrap_95ci_diff_ms": [
+    0.1243,
+    0.295
+  ],
+  "mannwhitney_p": 0.0005827505827505828,
+  "difference_exceeds_run_to_run_variation": false,
+  "pooled_p95_ms": {
+    "pytorch": 0.8320249999999983,
+    "onnxruntime": 0.2062549999999997
+  },
+  "pooled_p99_ms": {
+    "pytorch": 1.3111089999999994,
+    "onnxruntime": 0.3043839999999997
+  }
+}

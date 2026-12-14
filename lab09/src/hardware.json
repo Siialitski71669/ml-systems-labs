@@ -1,0 +1,6 @@
+{
+  "cpu": "Intel Core i5-12500H (4 P-cores + 8 E-cores)",
+  "peak_gflops_fp32": 710.4,
+  "peak_mem_bw_gbs": 25.6,
+  "source": "Derived theoretical upper bound: Intel ARK i5-12500H specifications (AVX2, P-core max turbo 4.5 GHz, E-core max turbo 3.3 GHz); FP32 AVX2 FMA estimate. Memory: single-channel DDR4-3200 theoretical bandwidth, 25.6 GB/s."
+}

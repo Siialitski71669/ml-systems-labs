@@ -1,0 +1,15 @@
+{
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+  "machine": "AMD64",
+  "os": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.9",
+  "torch": "2.3.1+cpu",
+  "physical_cores": 12,
+  "logical_cores": 16,
+  "ram_gb": 15.6,
+  "torch_default_threads": 12,
+  "load_avg_1min": null,
+  "cpu_percent_idle_check": 5.6,
+  "battery_plugged_in": true,
+  "battery_percent": 100
+}
