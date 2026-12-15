@@ -117,4 +117,8 @@ rebuilds the fixtures from the existing Fashion-MNIST IDX files in data/.
 GitHub Actions runs on every push. For the deliberate failure, manually run
 Lab 10 on the default branch with fail_demo enabled. Only the negative control
 will deliberately fail. Run again with the flag disabled for the normal checks.
-Both hosted run links are pending. No remote run was available during local testing.
+
+Both runs used commit `96b82a5` on master.
+
+- [Run 1](https://github.com/Siialitski71669/ml-systems-labs/actions/runs/49565569539) passed on push, including the Locust workload.
+- [Run 2](https://github.com/Siialitski71669/ml-systems-labs/actions/runs/49566200664/job/152619000388) failed as intended with `fail_demo` enabled. Only `test_ci_negative_control` failed. The other 18 tests passed.
