@@ -1,0 +1,19 @@
+..................F                                                      [100%]
+================================== FAILURES ===================================
+__________________________ test_ci_negative_control ___________________________
+
+    def test_ci_negative_control():
+        if os.getenv("LAB10_FAIL") == "true":
+>           pytest.fail("Deliberately failing workflow_dispatch run")
+E           Failed: Deliberately failing workflow_dispatch run
+
+lab10\tests\test_service.py:68: Failed
+============================== warnings summary ===============================
+.venv\Lib\site-packages\starlette\testclient.py:37
+  C:\Users\bogda\Downloads\ml-systems-labs\.venv\Lib\site-packages\starlette\testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED lab10\tests\test_service.py::test_ci_negative_control - Failed: Delibe...
+1 failed, 18 passed, 1 warning in 1.25s

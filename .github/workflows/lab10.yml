@@ -1,0 +1,35 @@
+name: Lab 10
+on:
+  push:
+  workflow_dispatch:
+    inputs:
+      fail_demo:
+        description: Deliberately fail the negative control
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: lab10/requirements.txt
+      - run: python -m pip install -r lab10/requirements.txt
+      - run: python -m pytest -v -s lab10/tests
+        env:
+          LAB10_FAIL: ${{ inputs.fail_demo && 'true' || 'false' }}
+      - run: python lab10/src/local_run.py
+      - run: python lab10/src/load_test.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lab10-evidence
+          path: |
+            lab10/results/locust/
+            lab10/results/alerts.jsonl
+            lab10/results/requests_sample.jsonl
